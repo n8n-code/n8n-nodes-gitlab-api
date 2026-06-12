@@ -1,0 +1,13 @@
+export { internalDescription } from './internal';
+export { notificationSettingsDescription } from './notification-settings';
+export { hooksDescription } from './hooks';
+export { todosDescription } from './todos';
+export { userDescription } from './user';
+export { deployKeysDescription } from './deploy-keys';
+export { applicationDescription } from './application';
+export { sidekiqDescription } from './sidekiq';
+export { templatesDescription } from './templates';
+export { gitignoresDescription } from './gitignores';
+export { gitlabCiYmlsDescription } from './gitlab-ci-ymls';
+export { dockerfilesDescription } from './dockerfiles';
+export { versionDescription } from './version';
